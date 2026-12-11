@@ -19,6 +19,8 @@ pnpm dev                          # http://localhost:3000 ，后台 /admin
 
 第一次打开 `/admin` 会让你创建管理员账号。
 
+`pnpm test:int` 会自动使用单独的 `site_foundation_test` 库（第一次需要先创建它），不要让测试连到 `pnpm start` 用的库：测试会以开发模式直接改库结构，之后生产迁移就会拒绝执行。
+
 ## 常用命令
 
 | 命令 | 作用 |
